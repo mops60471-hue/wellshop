@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/(.*)",
+      "destination": "http://de-bots8.h1cloud.net:25096/$1"
+    }
+  ]
+}
